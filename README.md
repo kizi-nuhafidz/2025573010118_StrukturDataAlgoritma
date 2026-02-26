@@ -1,0 +1,2 @@
+# 2025573010118_StrukturDataAlgoritma
+zizyy.poyy
